@@ -1,0 +1,27 @@
+.profile_image {
+    width: 70%; 
+    height: 70%;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.side-menu__item.active {
+    background-color: rgba(var(--primary-rgb), 0.1) !important;
+}
+
+.post-content {
+    white-space: pre-wrap;
+    line-height: 1.8;
+}
+
+.avatar.bg-primary-transparent {
+    background-color: rgba(var(--primary-rgb), 0.1);
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.card-title {
+    font-size: 1.1rem;
+}
